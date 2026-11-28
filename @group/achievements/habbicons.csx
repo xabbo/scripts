@@ -2,7 +2,7 @@
 /// @group Achievements
 /// @desc Automatically trigger Habbicons for achievement progression.
 /// @author 976mrtn
-/// @scripter 1.0.0-beta.133
+/// @scripter 1.1.6
 
 // Achievement: ACH_HabbiconUsed
 
